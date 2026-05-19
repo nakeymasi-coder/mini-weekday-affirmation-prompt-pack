@@ -1,1 +1,0 @@
-# mini-weekday-affirmation-prompt-pack
